@@ -1,0 +1,14 @@
+[validation_config]
+
+#path autopoll
+#sample path "D:\TMS\htdocs\tms_ayala_api\"
+tms_ayala_api_path=D:\TMS\htdocs\tms_ayala_api\
+
+#schedule task per second
+schedule_start=10
+
+#title in 
+title=Scheduler Validation
+
+#Clear Cache trigger per second
+clearCache_trigger=7200
